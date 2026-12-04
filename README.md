@@ -15,7 +15,7 @@
 All sequences are short, made-up example sequences written for practice. No external data was used.
 
 ## Author
-Minhaj Kauser
+Minhaj Kauser (Bioinformatics intern)
 
 ## Sample Output
 ![Output](reversecomplementoutput.png)
