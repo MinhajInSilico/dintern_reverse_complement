@@ -1,6 +1,5 @@
-# DNA Reverse Complement
-
-Project for the **DInterns Bioinformatics** project-based internship.
+# DNA Reverse Complement Project for the **DInterns Bioinformatics** project-based internship.
+- Build a python program to generate the reverse complement of DNA
 
 ## Requirements
 - Python 3.7+
