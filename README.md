@@ -16,3 +16,7 @@ All sequences are short, made-up example sequences written for practice. No exte
 
 ## Author
 Minhaj Kauser
+
+## Sample Output
+![Output](reversecomplementoutput.png)
+
