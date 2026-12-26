@@ -14,15 +14,6 @@ A simple Python script to generate the reverse complement of DNA sequence entere
 Run this command in terminal and then enter a DNA sequence when prompted:
     python reverse_complement.py
 
-## Example
-
-**Input**
-    Enter a DNA sequence: ACTGCTGC
-**Output**
-```
-    Valid DNA sequence.
-    Reverse complement: 
-```
 ## Author
 Minhaj Kauser
 
